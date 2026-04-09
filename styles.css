@@ -1,0 +1,292 @@
+
+:root {
+    --primary: #2f5d50;      
+    --secondary: #6db193;    
+    --accent: #f4a261;       
+    --background: #f6f7f5;   
+    --surface: #ffffff;      
+    --text: #2b2b2b;
+    --muted: #6b7280;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #f0f7f4, #edefee);
+    line-height: 1.6;
+    margin: auto 5%;
+}
+
+
+header {
+    display: flex;
+    width: 100%;
+    height: 10rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    background: linear-gradient(135deg, #2f5d50, #6db193);
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+header a  {
+    display: inline-block;
+}
+
+header a img {
+    max-height: 100px;
+    width: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+nav {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background: var(--surface);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 2rem auto;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 1rem;
+}
+
+nav ul li a {
+    color: var(--primary);
+    font-weight: 600;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: var(--accent);
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 2rem;
+    padding-bottom: 1rem;
+    color: var(--primary);
+}
+
+main .hero {
+    min-height: 15rem;
+    background: linear-gradient(rgba(47,93,80,0.7), rgba(47,93,80,0.7)),
+                url('assets/—Pngtree—plant_fresh_green_banner_1062206.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+}
+
+main {
+    margin-bottom: 3rem;
+}
+
+main .hero h1 {
+    font-size: 3.5rem;
+}
+
+main .hero p {
+    max-width: 600px;
+}
+
+main .hero article {
+   padding: 2rem;
+}
+
+main .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 2rem auto;
+}
+
+main .cards p {
+      color: var(--muted);
+      padding-top: 1rem;
+}
+
+main .cards article {
+   padding: 2rem;
+   background: var(--surface);
+   border: none;
+   border-radius: 12px;
+   box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main .cards article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+article .card-img {
+    width: 100%;
+    height: 256px;
+}
+
+article img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3rem;;
+    background: var(--primary);
+    color: #e5e7eb;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    padding: 2rem;
+}
+
+footer img {
+    width: 50px;
+    height: 60px;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+.button {
+    background: var(--accent);
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.button:hover {
+    background: #e76f51;
+}
+
+
+/* Media Queries */
+
+@media screen and (max-width: 840px) {
+    nav ul {
+        margin: 1rem 0;
+    }
+
+    main .hero {
+        height: auto;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    main .hero h1 {
+        font-size: 2rem;
+    }
+
+    main .hero p {
+        font-size: 0.95rem;
+    }
+
+    main .cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    main .cards article {
+        padding: 1.5rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        row-gap: 0.5rem;
+    }
+
+    footer img {
+        width: 40px;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    main .hero {
+        padding: 1.5rem 0.8rem;
+    }
+
+    /* nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
+        text-align: center;
+    } */
+}
